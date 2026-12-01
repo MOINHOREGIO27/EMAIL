@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de Assinatura | Moinho Régio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand-mark">MR</div>
+      <div>
+        <h1>Gerador de assinatura de e-mail</h1>
+        <p>Moinho Régio Alimentos S/A · Modelo institucional transparente</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel form-panel">
+      <h2>Dados do colaborador</h2>
+      <div class="field"><label for="name">Nome completo</label><input id="name" value="Alexandre Luiz Rodrigues"></div>
+      <div class="field"><label for="role">Cargo / Setor</label><input id="role" value="Analista de T.I."></div>
+      <div class="field"><label for="phone">Telefone</label><input id="phone" value="(45) 3220-7900"></div>
+      <div class="field"><label for="email">E-mail</label><input id="email" value="alexandre.luiz@moinhoregio.com.br"></div>
+      <div class="field"><label for="address">Endereço</label><input id="address" value="Rua D, 1600"></div>
+      <div class="field"><label for="city">Cidade / UF</label><input id="city" value="Cuiabá – MT"></div>
+      <div class="field"><label for="cep">CEP</label><input id="cep" value="78098-300"></div>
+      <div class="field"><label for="website">Site</label><input id="website" value="www.moinhoregio.com.br"></div>
+      <button id="download" class="download">Baixar assinatura PNG transparente</button>
+      <p class="hint">A imagem exportada mantém o fundo realmente transparente (canal alfa). Resolução: 3840 × 960 px.</p>
+    </section>
+
+    <section class="panel preview-panel">
+      <div class="preview-heading">
+        <div><h2>Pré-visualização</h2><p>Layout baseado no modelo enviado</p></div>
+        <span class="format-tag">PNG · FUNDO TRANSPARENTE</span>
+      </div>
+      <div class="preview-wrap">
+        <canvas id="signature" width="3840" height="960" aria-label="Prévia da assinatura de e-mail"></canvas>
+      </div>
+      <p class="hint">O quadriculado é apenas uma referência visual da transparência; ele não aparece no arquivo PNG.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
