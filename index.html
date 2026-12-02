@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3b2119">
+  <title>Gerador de Assinatura | Moinho Régio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <div class="workspace">
+      <aside class="editor card">
+        <div class="section-head">
+          <div><span class="step">01 / PERSONALIZAÇÃO</span><h2>Dados do colaborador</h2></div>
+        </div>
+        <div class="form-grid">
+          <div class="field full"><label for="name">Nome completo</label><input id="name" value="Guilherme Souza De Oliveira" autocomplete="name"></div>
+          <div class="field full"><label for="role">Cargo / departamento</label><input id="role" value="Analista de T.I."></div>
+          <div class="field full"><label for="branch">Filial do colaborador</label>
+            <div class="select-wrap"><select id="branch">
+              <option value="CAC" selected>FILIAL CAC</option>
+              <option value="CGB">FILIAL CGB</option>
+            </select><span class="select-chevron">⌄</span></div>
+          </div>
+          <div class="field"><label for="phone">Telefone da filial</label><input id="phone" value="(45) 3220-7900" autocomplete="tel"></div>
+          <div class="field full"><label for="emailLocal">E-mail corporativo</label>
+            <div class="email-field"><input id="emailLocal" value="guilherme.oliveira" autocomplete="off" spellcheck="false" aria-label="Parte do e-mail antes do arroba"><span class="email-domain">@moinhoregio.com.br</span></div>
+          </div>
+          <div class="field full"><label for="address">Endereço da filial</label><input id="address" value="R. Padre Anchieta, 663"></div>
+          <div class="field"><label for="city">Cidade / UF</label><input id="city" value="Cascavel – PR"></div>
+          <div class="field"><label for="cep">CEP</label><input id="cep" value="85803-740" autocomplete="postal-code"></div>
+          <div class="field full"><label for="website">Site institucional</label><input id="website" value="www.moinhoregio.com.br"></div>
+        </div>
+        <div class="editor-footer">
+          <div class="privacy-note"><span class="lock">◇</span><span>Os dados são processados localmente no seu navegador.</span></div>
+          <button id="download" class="primary"><span class="download-icon">↓</span> Baixar assinatura em PNG</button>
+        </div>
+      </aside>
+
+      <section class="preview card">
+        <div class="section-head preview-head">
+          <div><span class="step">02 / RESULTADO</span><h2>Pré-visualização</h2></div>
+        </div>
+        <div class="canvas-frame">
+          <div class="canvas-caption"><span>ASSINATURA CORPORATIVA</span><span>VISUALIZAÇÃO EM ESCALA</span></div>
+          <canvas id="signature" width="3400" height="1200" aria-label="Pré-visualização da assinatura de e-mail"></canvas>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
